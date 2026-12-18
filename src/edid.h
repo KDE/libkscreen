@@ -40,7 +40,7 @@ public:
     explicit Edid(const QByteArray &data, QObject *parent = nullptr);
     ~Edid() override;
 
-    Q_REQUIRED_RESULT Edid *clone() const;
+    [[nodiscard]] Edid *clone() const;
 
     bool isValid() const;
 
